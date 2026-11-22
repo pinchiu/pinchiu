@@ -33,11 +33,11 @@ I'm Scott, a bioinformatics and engineering student. I build small, complete sys
 
 | Project | Stack | Status | Scale | What it is |
 |---|---|:---:|---|---|
-| **Wake-on-LAN for Android** <br> [repo](https://github.com/pinchiu/wake-on-lan-for-android) | ![Rust](https://img.shields.io/badge/-Rust-000?logo=rust&logoColor=white) ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/-Android-3DDC84?logo=android&logoColor=white) ![MQTT](https://img.shields.io/badge/-MQTT-660066) | ![live](https://img.shields.io/badge/-live-2EA043) | **113 commits** <br> 2 Android apps <br> 3 desktop OSes | Remote power control from Android over LAN, Tailscale, or MQTT, backed by a zero-dependency Rust daemon. |
+| **Wake-on-LAN for Android** <br> [repo](https://github.com/pinchiu/wake-on-lan-for-android) | ![Rust](https://img.shields.io/badge/-Rust-000?logo=rust&logoColor=white) ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/-Android-3DDC84?logo=android&logoColor=white) ![MQTT](https://img.shields.io/badge/-MQTT-660066) | ![live](https://img.shields.io/badge/-live-2EA043) | **119 commits** <br> 2 Android apps <br> 3 desktop OSes | Remote power control from Android over LAN, Tailscale, or MQTT, backed by a zero-dependency Rust daemon. |
 | **Antigravity Updater** <br> [repo](https://github.com/pinchiu/antigravity-updater-for-ubuntu) | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black) | ![oss](https://img.shields.io/badge/-open_source-3178C6) | **10 commits** <br> Automated CLI | Dedicated updater and maintenance utility for developer workstations running Ubuntu, ensuring reproducible toolchain environments. |
 | **USB Sound Connect** <br> [repo](https://github.com/pinchiu/usb-sound-connect) | ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white) ![Audio](https://img.shields.io/badge/-ALSA_Audio-333) | ![oss](https://img.shields.io/badge/-open_source-3178C6) | **10 commits** <br> Low-level C++ | Lightweight native audio hardware connector and device switcher for Linux audio subsystems. |
 
-<sub>Metrics re-indexed from repositories. Last updated 2026-11-17.</sub>
+<sub>Metrics re-indexed from repositories. Last updated 2026-11-22.</sub>
 
 ## 📦 Open Source Repositories
 

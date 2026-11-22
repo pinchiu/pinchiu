@@ -5,7 +5,7 @@
       "scale": "Ubuntu Automation CLI"
     },
     "wake_on_lan": {
-      "commits": 113,
+      "commits": 119,
       "scale": "2 Android apps · Rust daemon · 3 desktop OSes"
     },
     "usb_sound": {
@@ -16,14 +16,14 @@
   "languages": {
     "repos": 3,
     "bytes": {
-      "Python": 29993,
-      "Shell": 5743,
-      "Kotlin": 497158,
-      "Rust": 227456,
-      "HTML": 33793,
+      "Python": 227366,
+      "Shell": 34874,
+      "Kotlin": 532064,
+      "Rust": 265229,
+      "HTML": 33961,
       "C++": 6807,
       "Batchfile": 1109
     }
   },
-  "updated_at": "2026-11-17"
+  "updated_at": "2026-11-22"
 }
