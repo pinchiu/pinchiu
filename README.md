@@ -37,7 +37,7 @@ I'm Scott, a bioinformatics and engineering student. I build small, complete sys
 | **Antigravity Updater** <br> [repo](https://github.com/pinchiu/antigravity-updater-for-ubuntu) | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black) | ![oss](https://img.shields.io/badge/-open_source-3178C6) | **10 commits** <br> Automated CLI | Dedicated updater and maintenance utility for developer workstations running Ubuntu, ensuring reproducible toolchain environments. |
 | **USB Sound Connect** <br> [repo](https://github.com/pinchiu/usb-sound-connect) | ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white) ![Audio](https://img.shields.io/badge/-ALSA_Audio-333) | ![oss](https://img.shields.io/badge/-open_source-3178C6) | **10 commits** <br> Low-level C++ | Lightweight native audio hardware connector and device switcher for Linux audio subsystems. |
 
-<sub>Metrics re-indexed from repositories. Last updated 2026-11-29.</sub>
+<sub>Metrics re-indexed from repositories. Last updated 2026-12-06.</sub>
 
 ## 📦 Open Source Repositories
 
